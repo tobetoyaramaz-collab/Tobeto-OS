@@ -1,0 +1,13 @@
+{
+  "name": "tobeto-os",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TOBETO OS masaüstü arayüzü",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "electron": "^33.0.0"
+  }
+}
